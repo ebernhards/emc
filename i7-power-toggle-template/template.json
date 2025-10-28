@@ -1,0 +1,13 @@
+{
+  "name": "i7 Power Toggle",
+  "author": "YourName",
+  "description": "Template to power on/off the i7 system",
+  "type": "custom",
+  "install": [],
+  "run": {
+    "executable": "./start.sh",
+    "args": [],
+    "stop": "./stop.sh"
+  },
+  "variables": []
+}
