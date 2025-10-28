@@ -1,13 +1,13 @@
 {
   "name": "i7 Power Toggle",
-  "author": "YourName",
-  "description": "Template to power on/off the i7 system",
-  "type": "custom",
+  "author": "Emils Bernhards",
+  "description": "Template to power on/off the i7 node via scripts",
+  "environment": "host",
+  "variables": [],
   "install": [],
   "run": {
-    "executable": "./start.sh",
-    "args": [],
+    "start": "./start.sh",
     "stop": "./stop.sh"
   },
-  "variables": []
+  "hooks": {}
 }
